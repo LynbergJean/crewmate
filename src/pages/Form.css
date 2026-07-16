@@ -1,0 +1,129 @@
+.form-page {
+  max-width: 560px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.form-page h1 {
+  font-size: 2rem;
+  color: #1a1a2e;
+  margin-bottom: 28px;
+}
+
+.crew-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.crew-form label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: -8px;
+}
+
+.crew-form input {
+  padding: 10px 14px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.crew-form input:focus {
+  border-color: #7c3aed;
+}
+
+.option-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.option {
+  padding: 8px 18px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+}
+
+.option:hover {
+  border-color: #7c3aed;
+}
+
+.option.selected {
+  background: #7c3aed;
+  color: white;
+  border-color: #7c3aed;
+}
+
+.color-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 3px solid transparent;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.color-btn:hover {
+  transform: scale(1.15);
+}
+
+.color-btn.selected {
+  border-color: #1a1a2e;
+  transform: scale(1.2);
+}
+
+.submit-btn {
+  padding: 12px;
+  background: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s;
+}
+
+.submit-btn:hover {
+  background: #6d28d9;
+}
+
+.master-btn {
+  padding: 12px;
+  background: #f59e0b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.master-btn:hover {
+  background: #d97706;
+}
+
+.delete-btn {
+  padding: 12px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
